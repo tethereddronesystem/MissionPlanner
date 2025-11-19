@@ -201,7 +201,7 @@ namespace MissionPlanner
                 return;
             }
 
-            name = "Mission Planner";
+            name = "Garuda Planner";
 
             try
             {
